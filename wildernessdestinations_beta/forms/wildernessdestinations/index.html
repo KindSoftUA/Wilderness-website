@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="quiz-container">
+    <div class="overlay">
+   
+  <form id="travelQuiz" method="post" action="https://getform.io/f/aoloolvb" >
+    <div class="step active" data-step="1">
+      <h1>Where would you like to travel?</h1>
+      <div class="options" id="step1-options">
+        <div class="option-btn" data-value="Botswana">Botswana</div>
+        <div class="option-btn" data-value="Namibia">Namibia</div>
+        <div class="option-btn" data-value="Rwanda">Rwanda</div>
+        <div class="option-btn" data-value="Tanzania">Tanzania</div>
+        <div class="option-btn" data-value="South Africa">South Africa</div>
+        <div class="option-btn" data-value="Zambia">Zambia</div>
+        <div class="option-btn" data-value="Zimbabwe">Zimbabwe</div>
+        <div class="option-btn" data-value="Kenya">Kenya</div>
+      </div>
+      <input type="hidden" name="travel_destination" id="travel_destination" required />
+      <div class="button-container">
+        <button type="button" id="next1" disabled>Next</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="2">
+      <div class="back-btn-container">
+      <button type="button" class="back-btn" id="back2">&lt; Back</button>
+    </div>
+      <h1 >Do you have a specific region or camp in mind? <span class="optional-text">*Optional</span></h1>
+      <div class="select-container">
+        <select name="region_camp" id="region_camp" multiple >
+      </select>
+      </div>
+      <div class="button-container">
+      <button type="button" id="next2">Next</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="3">
+      <div class="back-btn-container">
+      <button type="button" class="back-btn" id="back3">&lt; Back</button>
+    </div>
+      <h1>When would you like to travel?</h1>
+      <div class="select-container">
+        <div class="options" id="step3-options">
+          <div class="option-btn" data-value="I know exactly when">I know exactly when</div>
+          <div class="option-btn" data-value="I have a rough idea">I have a rough idea</div>
+          <div class="option-btn" data-value="Tell me when is best">Tell me when is best</div>
+        </div>
+      </div>
+      <input type="hidden" name="travel_time_option" id="travel_time_option" required />
+      <div class="button-container">
+      <button type="button" id="next3" disabled>Next</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="4">
+      <div class="back-btn-container">
+      <button type="button" class="back-btn" id="back4">&lt; Back</button>
+    </div>
+      <h1>When would you like to travel?</h1>
+     
+      <div class="month-selector">
+        <small>Choose one month</small>
+        <div class="year-nav">
+          <button id="prevYear">‹</button>
+          <span id="yearDisplay"></span>
+          <button id="nextYear">›</button>
+        </div>
+      
+        <div id="monthOptions" class="month-options"></div>
+      
+        <input type="hidden" id="travel_month" name="travel_month" />
+
+      </div>
+      <div class="button-container">
+      <button type="button" id="next4" disabled>Next</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="5">
+      <div class="back-btn-container">
+      <button type="button" class="back-btn" id="back5">&lt; Back</button>
+      </div>
+      <h1>Who are you travelling with?</h1>
+    
+      <div class="options" id="step5-options">
+        <div class="select-container-travel">
+          <div class="option-btn travel" data-value="Couple">Couple</div>
+          <div class="option-btn travel" data-value="Solo">Solo</div>
+          <div class="option-btn travel" data-value="Family">Family</div>
+          <div class="option-btn travel" data-value="Friends">Friends</div>
+        </div>
+       
+          <input type="hidden" name="travel_with" id="travel_with" required />
+          <div>
+            <label class="checkbox-label"><input type="checkbox" name="trade_agent" value="1" /> I'm a trade agent enquiring for someone else</label>
+            <label class="checkbox-label"><input type="checkbox" name="media_opportunity" value="1" /> I am enquiring for a media opportunity</label>
+          </div>
+        
+        </div>
+        <div class="button-container">
+      <button type="button" id="next5" disabled>Next</button>
+      </div>
+    </div>
+
+    <div class="step"  data-step="6">
+      <div class="back-btn-container">
+      <button type="button" class="back-btn" id="back6">&lt; Back</button>
+      </div>
+      <h1>What is your travel budget per person?</h1>
+      <div class="price-tab">
+        
+    
+      <div class="options" id="step6-options">
+        <div class="option-btn price" data-value="USD 7.5K - 10K">USD 7.5K - 10K</div>
+        <div class="option-btn price" data-value="USD 10K - 20K">USD 10K - 20K</div>
+        <div class="option-btn price" data-value="USD 20K - 40K">USD 20K - 40K</div>
+        <div class="option-btn price" data-value="USD 40K+">USD 40K+</div>
+      </div>
+      <input type="hidden" name="travel_budget" id="travel_budget" required />
+      <div class="button-container">
+      <button type="button" id="next6" disabled>Next</button>
+      </div>
+    </div>
+    </div>
+
+    <div class="step" data-step="7">
+      <div class="back-btn-container">
+      <button type="button" class="back-btn" id="back7">&lt; Back</button>
+      </div>
+      <h1>Tell us more about your trip <span class="optional-text">*Optional</span></h1>
+      <div class="options_text" id="step7-options">
+        <div class="select-container-text">
+
+            <textarea name="trip_details" rows="5" placeholder="Are you traveling for a specific purpose, is there anything specific you would like to experience etc..."></textarea>
+            <p> <span class="optional-text">Have you been referred? *Optional</span></p>
+          <div class="options" id="step7-options">
+            <div class="option-btn" data-value="Yes">Yes</div>
+            <div class="option-btn" data-value="No">No</div>
+          </div>
+          </div>
+        </div>
+      <input type="hidden" name="referred" id="referred" />
+      <div class="button-container">
+      <button type="button" id="skip7" class="skip-btn">Skip</button>
+      <button type="button" id="next7" disabled>Next</button>
+      </div>
+    </div>
+
+    <div class="step" data-step="8">
+      <div class="options_text" id="step7-options1">
+        <div class="select-container-text">
+          
+            <h1>Your Details</h1>
+            <p>Our expert Travel Designers will contact you to design your bespoke journey.</p>
+            <input type="email" name="email" placeholder="Email Address" required />
+            <input type="text" name="first_name" placeholder="First Name" required />
+            <input type="text" name="surname" placeholder="Surname" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <p>Preferred method of contact:</p>
+            <label><input type="radio" name="contact_method" value="Email" checked /> Email</label>
+            <label><input type="radio" name="contact_method" value="Phone" /> Phone</label>
+            <label><input type="radio" name="contact_method" value="Video" /> Video</label>
+            <label class="checkbox-label"><input type="checkbox" name="share_info" /> I am happy to share my personal information with a travel specialist</label>
+            <label class="checkbox-label"><input type="checkbox" name="subscribe_news" /> I would like to receive the latest news from Wilderness</label>
+          </div>
+        </div>
+            <div class="button-container">
+            <input type="submit" value="Submit" />
+            </div>
+            
+    </div>
+
+    <div class="progress-bar">
+      <div class="progress-bar-fill"></div>
+    </div>
+  </form>
+  </div>
+</div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

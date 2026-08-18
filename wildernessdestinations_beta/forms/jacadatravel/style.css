@@ -1,0 +1,352 @@
+/* --------------- СБОРНАЯ СТИЛИСТИКА (кремово-золотистая палитра) --------------- */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Georgia', serif;
+      background-color: #fdfaf5; /* лёгкий кремовый фон */
+      color: #3a3a3a;
+      line-height: 1.6;
+    }
+    h1, h2, h3 {
+      margin: 0;
+      padding: 0;
+      font-weight: normal;
+    }
+    .container {
+      max-width: 800px;
+      margin: 50px auto;
+      padding: 30px 20px;
+      background-color: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    /* Заголовки на каждом шаге */
+    .step-title {
+      font-family: 'Georgia', serif;
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #2f2f2f;
+    }
+    .step-subtitle {
+      font-size: 1rem;
+      margin-bottom: 20px;
+      color: #5a5a5a;
+    }
+
+    /* Кнопки «Next Step» и «Previous» */
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 30px;
+    }
+    .btn {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+    .btn-next {
+      background-color: #c0a06b; /* золотистый */
+      color: #fff;
+    }
+    .btn-next:disabled {
+      background-color: #e3d9c8;
+      cursor: not-allowed;
+      color: #fff;
+    }
+    .btn-next:hover:not(:disabled) {
+      background-color: #a68c53;
+    }
+    .btn-prev {
+      background: none;
+      color: #c0a06b;
+      font-size: 0.9rem;
+      align-self: center;
+    }
+    .btn-prev:hover {
+      color: #8c7347;
+    }
+
+    /* Скрываем все шаги, кроме активного */
+    .step {
+      display: none;
+    }
+    .step.active {
+      display: block;
+    }
+
+    /* -------------------- ШАГ 1: НАПРАВЛЕНИЯ -------------------- */
+    .tags-input {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .tag {
+      background-color: #f0ead8;
+      color: #5a4c31;
+      padding: 6px 10px;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+    }
+    .tag .remove-tag {
+      margin-left: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .tags-input input[type="text"] {
+      flex: 1;
+      padding: 10px;
+      border: 1px solid #ddd3c3;
+      border-radius: 4px 0 0 4px;
+      font-size: 1rem;
+      color: #333;
+      outline: none;
+    }
+    .tags-input button.add-btn {
+      background-color: #c0a06b;
+      border: none;
+      padding: 10px 20px;
+      color: #fff;
+      font-size: 1rem;
+      border-radius: 0 4px 4px 0;
+      cursor: pointer;
+    }
+    .tags-input button.add-btn:hover {
+      background-color: #a68c53;
+    }
+
+    /* -------------------- ШАГ 2: ДАТЫ -------------------- */
+    .months-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .month-card {
+      border: 1px solid #c0a06b;
+      border-radius: 4px;
+      position: relative;
+      padding: 14px;
+      text-align: center;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      color: #3a3a3a;
+    }
+    .month-card.selected {
+      background-color: #c0a06b;
+      color: #ffffff;
+    }
+    .month-card input[type="checkbox"] {
+      position: absolute;
+      opacity: 0;
+      pointer-events: none;
+    }
+    .year-selector {
+      text-align: center;
+      margin-bottom: 10px;
+      font-size: 1.1rem;
+      color: #5a5a5a;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+    .year-selector .arrow {
+      cursor: pointer;
+      font-size: 1.5rem;
+      user-select: none;
+      color: #c0a06b;
+    }
+    .year-selector .arrow:hover {
+      color: #a68c53;
+    }
+
+    /* -------------------- ШАГ 3: С КЕМ ПУТЕШЕСТВУЕТЕ (ТИП) -------------------- */
+    .travelers-list {
+      margin-top: 20px;
+      border: 1px solid #c0a06b;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .travelers-list label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border-bottom: 1px solid #efdac1;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+      font-size: 1rem;
+      color: #3a3a3a;
+    }
+    .travelers-list label:last-child {
+      border-bottom: none;
+    }
+    .travelers-list input[type="radio"] {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .travelers-list label:hover {
+      background-color: #f5f0e7;
+    }
+    .travelers-list label.selected {
+      background-color: #c0a06b;
+      color: #ffffff;
+    }
+
+    /* -------------------- ШАГ 4: С КЕМ ПУТЕШЕСТВУЕТЕ (КОЛИЧЕСТВО) -------------------- */
+    .select-row {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .select-row label {
+      font-size: 1rem;
+      margin-bottom: 6px;
+      color: #5a5a5a;
+    }
+    .select-row select {
+      padding: 10px;
+      font-size: 1rem;
+      border: 1px solid #ddd3c3;
+      border-radius: 4px;
+      width: 150px;
+      outline: none;
+    }
+
+    /* -------------------- ШАГ 5: ЧТО БОЛЕЕ ВСЕГО ПРИВЛЕКАЕТ -------------------- */
+    .appealing-list {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .appealing-list .option {
+      border: 1px solid #c0a06b;
+      border-radius: 4px;
+      padding: 12px;
+      cursor: pointer;
+      font-size: 0.95rem;
+      color: #3a3a3a;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .appealing-list .option input[type="checkbox"] {
+      pointer-events: none;
+      opacity: 0;
+    }
+    .appealing-list .option.selected {
+      background-color: #c0a06b;
+      color: #ffffff;
+    }
+    /* Максимум 3 опции */
+    .appealing-list .option.disabled {
+      cursor: not-allowed;
+      opacity: 0.5;
+    }
+
+    /* -------------------- ШАГ 6: БЮДЖЕТ -------------------- */
+    .budget-container {
+      margin-top: 20px;
+    }
+    .budget-currency {
+      margin-bottom: 20px;
+    }
+    .budget-currency select {
+      padding: 10px;
+      font-size: 1rem;
+      border: 1px solid #ddd3c3;
+      border-radius: 4px;
+      outline: none;
+      width: 120px;
+    }
+    .budget-slider {
+      position: relative;
+      width: 100%;
+      margin-top: 30px;
+    }
+    .budget-slider input[type="range"] {
+      width: 100%;
+      -webkit-appearance: none;
+      appearance: none;
+      height: 4px;
+      background: #ddd3c3;
+      outline: none;
+      border-radius: 2px;
+    }
+    .budget-slider input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      background: #c0a06b;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      box-shadow: 0 0 2px rgba(0,0,0,0.2);
+    }
+    .budget-values {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.9rem;
+      margin-top: 6px;
+      color: #5a5a5a;
+    }
+
+    /* -------------------- ШАГ 7: КОНТАКТЫ -------------------- */
+    .contact-form {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .contact-form input[type="text"],
+    .contact-form input[type="email"],
+    .contact-form input[type="tel"] {
+      padding: 10px;
+      font-size: 1rem;
+      border: 1px solid #ddd3c3;
+      border-radius: 4px;
+      outline: none;
+    }
+    .consents {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.9rem;
+      color: #3a3a3a;
+    }
+    .consents label {
+      display: inline;
+      align-items: flex-start;
+      gap: 10px;
+      cursor: pointer;
+    }
+    .consents input[type="radio"] {
+      margin-top: 3px;
+    }
+
+    /* Скрытые radio для требований валидации */
+    input[type="radio"], input[type="checkbox"] {
+      margin-right: 6px;
+    }
+
+    /* Ошибка */
+    .error-message {
+      color: #b00020;
+      font-size: 0.85rem;
+      margin-top: 6px;
+      display: none;
+    }
+    .error-message.active {
+      display: block;
+    }

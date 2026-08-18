@@ -1,0 +1,326 @@
+ /* Full page background with blur overlay */
+body {
+  margin: 0;
+  background: url('https://www.wildernessdestinations.com/media/gpzgtmrn/mombo-gallery-delta-channel.jpg?auto=format&fit=crop&w=1470&q=80') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Georgia', serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  position: relative;
+
+}
+
+/* Blur overlay */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(8px);
+  background-color: rgba(0, 0, 0, 0.4); /* Optional: darken background */
+  z-index: 0;
+}
+
+/* Centered form container */
+.quiz-container {
+  position: relative;
+  z-index: 1;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 100%;
+}
+#step1-options {
+  
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Create 3 equal columns */
+  gap: 20px; /* Space between the items */
+  
+}
+  
+.main-page {
+    font-weight: normal;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  
+  h1 {
+    font-weight: normal;
+    font-size: 1.8rem;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  
+  .step {
+    display: none;
+  }
+  .step.active {
+    display: block;
+  }
+  .options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .options_text {
+ 
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .option-btn {
+    background: rgba(0,0,0,.5);
+    padding: 15px 25px;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+    user-select: none;
+    transition: all 0.3s ease;
+    min-width: 100px;
+    text-align: center;
+    font-size: .875rem;
+  }
+  .option-btn.travel {
+    margin: 10px 10px;
+    width: 500px;
+  }
+ 
+  .option-btn.selected {
+    background: white;
+    border-color: white;
+    color: black;
+  }
+  
+
+.select-container-text textarea {
+  display: block;
+  margin: 0 auto; /* centers the element */
+  width: 80%;     /* or any appropriate width */
+}
+
+  #step7-options {
+    justify-content: center; /* Center horizontally */
+}
+
+  .option-btn.active {
+    background: white;
+    border-color: white;
+    color: black;
+  }
+  
+.button-container {
+  display: flex;
+  justify-content: center; /* Horizontally center the button */
+  align-items: center; /* Vertically center the button */
+  height: 100%; /* Full height */
+}
+
+  button, input[type="submit"] {
+    background: #d15300;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    float:right;
+    width:327px;
+  
+  }
+  button[disabled], input[disabled] {
+    background: #123438;
+    cursor: not-allowed;
+    width: 327px;
+  }
+  
+
+  input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+    width: 50%;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+  label.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    user-select: none;
+    margin-bottom: 10px;
+  }
+  label.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+
+  .back-btn-container {
+    display: flex;  /* Use Flexbox to align children */
+    justify-content: flex-start;  /* Align the button to the left */
+    margin-bottom: 20px; /* Space between back button and next element */
+    width: 100%;
+}
+
+  .back-btn {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+  
+  .select-container {
+    display: flex;
+    justify-content: center; /* Center the select box horizontally */
+    align-items: center; /* Center the select box vertically */
+    width: 100%; /* Ensure full width of the container */
+  }
+  
+  #region_camp {
+    padding: 30px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+  
+    display: flex;
+    justify-content: center;
+}
+
+.optional-text {
+  display: block; /* Make the span element a block to appear on a new line */
+  font-size: 0.8rem;
+  color: #ccc;
+  margin-top: 16px;
+  margin-bottom: 12px;
+  text-align: center; /* Center the optional text */
+}
+
+#step5-options {
+  display: flex;
+  flex-direction: column; /* Stack elements vertically */
+  align-items: center; /* Center horizontally */
+  justify-content: center;
+  width: 100%; /* Full width */
+ 
+}
+.select-container.travel {
+  /* display: flex
+; */
+  justify-content: center;
+  align-items: center;
+  width: 600px;
+  float: right;
+}
+ 
+  .progress-bar {
+    height: 4px;
+    background: rgba(255 255 255 / 0.3);
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 30px;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    width: 0%;
+    background: #d15300;
+    transition: width 0.3s ease;
+  }
+  .skip-btn {
+    background: #444;
+    margin: 20px;
+  }
+  
+  .price-tab {
+    display: grid;
+    place-items: center;
+    text-align: center;
+  }
+  
+.select-container-text {
+  width: 90%;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left; /* keep form labels aligned nicely */
+}
+
+.select-container-text input[type="text"],
+.select-container-text input[type="email"],
+.select-container-text input[type="tel"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+  
+.month-selector {
+  max-width: 500px;
+  margin: 30px auto;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.year-nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.year-nav button {
+  font-size: 20px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+#yearDisplay {
+  font-size: 20px;
+  font-weight: bold;
+  min-width: 60px;
+}
+
+.month-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+
+.next-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 6px;
+}
+
+.next-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+  

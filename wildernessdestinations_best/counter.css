@@ -1,0 +1,156 @@
+#page11_content {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#page11_content h1 {
+    position: relative;
+    top: -14.6vh;
+    margin: 0px !important;
+}
+
+.counter-container {
+    position: relative;
+    top: -9.5vh;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(15px);
+    padding: 1rem;
+    border-radius: 8px;
+    width: 600px;
+    max-height: 224px;
+    color: white;
+    letter-spacing: 0.5px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.counter-container strong {
+    font-size: 16.5px !important;
+    font-weight: 500;
+}
+
+.counter-container span {
+    font-size: 16.5px !important;
+    color: hsla(0, 0%, 100%, 0.5) !important;
+}
+
+.counter-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 0.1vh;
+}
+
+.counter-label {
+    position: relative;
+    left: 0vw;
+    flex: 1 1 60%;
+}
+
+.counter-label span {
+    display: block;
+    font-size: 13px;
+    color: #ccc;
+    margin-top: 2px;
+}
+
+.counter-buttons {
+    display: flex;
+    align-items: center;
+}
+
+.counter-buttons svg {
+    width: 20px;
+    height: 20px;
+}
+
+.counter-btn {
+    width: 40px !important;
+    height: 40px !important;
+    padding: 0px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid #fff;
+    color: white;
+    font-size: 18px;
+    line-height: 0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.counter-buttons span {
+    min-width: 18px;
+    text-align: center;
+    font-size: 16px;
+    color: white !important;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+@media screen and (max-width: 600px) {
+    #page11_content h1 {
+        position: relative;
+        top: -24.25vh;
+        margin: 0px !important;
+    }
+
+    .counter-container {
+        position: relative;
+        top: -20vh;
+        width: 380px !important;
+    }
+}
+
+#page11_content .option-btn {
+    width: 295px !important;
+    height: 54px !important;
+    padding: 0px !important;
+    margin-bottom: 0px !important;
+    letter-spacing: 2px !important;
+}
+
+.page11_special .options {
+    position: relative;
+    top: -8.5vh !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.page11_special h1 {
+    top: -13.5vh !important;
+}
+
+@media screen and (max-width: 600px) {
+
+    .page11_special h1 {
+        position: relative;
+        left: 63px !important;
+        width: 286px;
+    }
+
+    .page11_special {
+        position: relative;
+        width: 380px !important;
+        top: -11.6vh !important;
+    }
+    #page11_content .options {
+        top: -11vh !important;
+    }
+    #page11_content .option-btn {
+        width: 380px !important;
+        height: 58px !important;
+        padding-top: 5px !important;
+        font-size: 15px;
+        letter-spacing: 3px !important;
+    }
+}

@@ -1,0 +1,265 @@
+.page8 .container {
+    position: relative;
+    top: 12.25vh;
+    left: 0vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.page8 .container h1 {
+    margin: 0px;
+    position: relative;
+    left: 0.3vw;
+    margin-bottom: 8.25vh;
+}
+
+.page8 .container h2 {
+    position: relative;
+    left: 0vw;
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Athelas", Georgia, "Times New Roman", Baskerville, ui-serif, system-ui, -apple-system, serif;
+}
+
+#special_on_desktop2 {
+    position: relative;
+    top: 0vh !important;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+}
+
+.page8 .container h1 .hide_on_mobile {
+    position: relative;
+    top: 0vh !important;
+}
+
+.page8 .container .hide_on_mobile {
+    position: relative;
+    top: 6vh !important;
+}
+
+.page8 .container textarea {
+    width: 761px;
+    height: 112px;
+    padding-left: 32px;
+    padding-right: 32px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    background: rgba(0, 0, 0, 0.5) !important;
+    color: white !important;
+    letter-spacing: 1.3px;
+    border-radius: 8px;
+}
+
+.page8 .container textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.page8 .options {
+    position: relative;
+    top: 1.8vh;
+    width: 460px;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.page8 .option-btn {
+    width: 225px !important;
+}
+
+.page8 .skip-btn {
+    position: relative;
+    top: 5vh;
+    margin-left: 0vw;
+    margin-top: 0vh;
+    width: 325px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 20px;
+    padding-bottom: 16px;
+    height: 54px;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.25) !important;
+    border: 1.5px solid rgb(255, 110, 0);
+    color: white;
+    letter-spacing: 3px;
+    line-height: 0.5;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+@media screen and (max-width:600px) {
+    .page8 h1 {
+        position: relative;
+        top: -1.3vh;
+        margin-bottom: 2.3vh !important;
+    }
+
+    .page8 textarea {
+        width: 380px !important;
+        height: 130px !important;
+        padding-left: 32px !important;
+        padding-right: 32px !important;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        font-size: 14.5px;
+        letter-spacing: 2px !important;
+    }
+
+    .page8 #special_on_desktop2 {
+        font-size: 12px;
+    }
+
+    .page8 .options {
+        justify-content: center;
+        margin-top: 0.5vh;
+    }
+
+    .page8 .option-btn {
+        width: 186px !important;
+        height: 54px !important;
+        padding-top: 20px !important;
+    }
+
+    .page8 .skip-btn img {
+        width: 11px;
+        height: 11px;
+    }
+
+    .page8 .skip-btn {
+        top: 17vh;
+        width: 380px !important;
+        height: 58px !important;
+        font-size: 13.5px !important;
+        letter-spacing: 2.5px;
+    }
+
+    .page8 .hide_on_mobile {
+        display: none;
+    }
+
+    #input-organization2 {
+        margin-top: 0.3vh !important;
+        width: 380px !important;
+        height: 80px;
+        padding: 16px;
+    }
+}
+
+#input-organization2 {
+    visibility: hidden;
+    position: relative;
+    margin-top: 0.7vh;
+    box-sizing: border-box;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    letter-spacing: 2px;
+
+    width: 458px;
+    height: 80px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* cleaned up */
+
+    background: rgba(0 0 0 / 0.5);
+    border-radius: 0.5rem;
+    border: 2px solid transparent;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 400;
+    user-select: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    min-width: 100px;
+
+    line-height: 1;
+    /* added */
+    vertical-align: middle;
+    /* added */
+    font-size: 15px;
+    text-align: left;
+}
+
+#input-organization2 input {
+    color: white !important;
+    font-size: 19px;
+    position: absolute !important;
+    top: 35px !important;
+    left: 0px !important;
+    width: 346px !important;
+    height: 28px !important;
+    background-color: transparent;
+}
+
+#input-organization2 p {
+    width: 100%;
+    position: relative;
+    left: -1.1vw;
+    top: 0.1vh;
+}
+
+.page8 .floating-label {
+    position: absolute !important;
+    top: 32px !important;
+    left: 10px !important;
+    background-color: transparent;
+    color: white !important;
+}
+
+.floating-input:focus+.floating-label,
+.floating-input:not(:placeholder-shown)+.floating-label {
+    top: 18px !important;
+    left: 8px;
+    color: rgba(255, 255, 255, 0.5) !important;
+    font-size: 11.25px !important;
+    letter-spacing: 2.5px !important;
+}
+
+@media screen and (max-width: 600px) {
+
+    .floating-input:focus+.floating-label,
+    .floating-input:not(:placeholder-shown)+.floating-label {
+        top: 18px !important;
+        left: 8px;
+        color: rgba(255, 255, 255, 0.5) !important;
+        font-size: 14px !important;
+        letter-spacing: 1px !important;
+    }
+}
+
+.page9 .container h1 {
+    margin: 0px !important;
+}
+
+.page9 .container {
+    width: 569px;
+    position: relative;
+    top: 12.25vh;
+    left: calc(50vw - 284.5px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+}
+
+.page9 p {
+    margin-top: 5.25vh;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    font-size: 16.2px;
+    text-align: center;
+    word-spacing: 2.5px;
+    line-height: 1.4;
+}
+.page9 .prefered {
+    display: flex;
+    flex-direction: row;
+    height: 24px !important;
+}
+
+.page9 .prefered p {
+    margin-top: 0vh;
+}

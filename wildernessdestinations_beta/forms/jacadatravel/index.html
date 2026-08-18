@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+      
+    <div class="container">
+    
+        <!-- =============== ФОРМА =============== -->
+            <form id="travelQuizForm" action="https://getform.io/f/aoloolvb" method="POST">
+            <!-- --------------- ШАГ 1: НАПРАВЛЕНИЯ --------------- -->
+            <div class="step active" id="step1">
+                <h1 class="step-title">Where would you like to travel?</h1>
+                <p class="step-subtitle">Please select the destinations you'd like to visit</p>
+                <div class="tags-input">
+                    <input type="text" id="destinationInput" placeholder="Type your destination and hit Enter" />
+                    <div id="suggestions" style="border:1px solid #ccc; max-width:300px; display:none; position:absolute; background:#fff; z-index:100;"></div>
+
+                    <button type="button" class="add-btn" id="addDestinationBtn">ADD</button>
+                </div>
+                <div class="tags-input" id="tagsContainer">
+                    <!-- Теги появятся здесь -->
+                </div>
+                <div class="error-message" id="step1Error">Пожалуйста, добавьте хотя бы одно направление.</div>
+                <div class="buttons">
+                    <span></span>
+                    <button type="button" class="btn btn-next" id="next1" disabled>NEXT STEP</button>
+                </div>
+            </div>
+
+            <!-- --------------- ШАГ 2: КОГДА --------------- -->
+            <div class="step" id="step2">
+                <h1 class="step-title">When would you like to travel?</h1>
+                <p class="step-subtitle">Please select one or more of the following. A general idea is fine.</p>
+                <div class="year-selector">
+                    <span class="arrow" id="prevYear">&lt;</span>
+                    <span id="currentYear">2025</span>
+                    <span class="arrow" id="nextYear">&gt;</span>
+                </div>
+                <div class="months-grid" id="monthsGrid">
+                    <!-- Карточки месяцев (будут заполнены JS) -->
+                </div>
+                <div class="error-message" id="step2Error">Пожалуйста, выберите хотя бы один месяц.</div>
+                <div class="buttons">
+                    <button type="button" class="btn btn-prev" id="prev2">Previous</button>
+                    <button type="button" class="btn btn-next" id="next2" disabled>NEXT STEP</button>
+                </div>
+            </div>
+
+            <!-- --------------- ШАГ 3: С КЕМ ПУТЕШЕСТВУЕТЕ (ТИП) --------------- -->
+            <div class="step" id="step3">
+                <h1 class="step-title">Who are you travelling with?</h1>
+                <p class="step-subtitle">Please select one of the following</p>
+                <div class="travelers-list" id="travelerTypeList">
+                    <label data-value="Couple">
+                        Couple
+                        <input type="radio" name="travelerType" value="Couple" />
+                    </label>
+                    <label data-value="Family">
+                        Family
+                        <input type="radio" name="travelerType" value="Family" />
+                    </label>
+                    <label data-value="Group of Friends">
+                        Group of Friends
+                        <input type="radio" name="travelerType" value="Group of Friends" />
+                    </label>
+                    <label data-value="Solo">
+                        Solo
+                        <input type="radio" name="travelerType" value="Solo" />
+                    </label>
+                    <label data-value="2+ Families">
+                        2+ Families
+                        <input type="radio" name="travelerType" value="2+ Families" />
+                    </label>
+                    <label data-value="Other">
+                        Other
+                        <input type="radio" name="travelerType" value="Other" />
+                    </label>
+                </div>
+                <div class="error-message" id="step3Error">Пожалуйста, выберите один вариант.</div>
+                <div class="buttons">
+                    <button type="button" class="btn btn-prev" id="prev3">Previous</button>
+                    <button type="button" class="btn btn-next" id="next3" disabled>NEXT STEP</button>
+                </div>
+            </div>
+
+            <!-- --------------- ШАГ 4: С КЕМ ПУТЕШЕСТВУЕТЕ (КОЛИЧЕСТВО) --------------- -->
+            <div class="step" id="step4">
+                <h1 class="step-title">Who are you travelling with?</h1>
+                <p class="step-subtitle">How many people will be travelling? How many under 18?</p>
+                <div class="select-row">
+                    <label for="totalTravelers">How many people will be travelling?</label>
+                    <select id="totalTravelers" name="totalTravelers">
+                        <option value="" selected disabled>Choose...</option>
+                        <!-- Числа от 1 до 10 -->
+                        <script>
+                            for (let i = 1; i <= 10; i++) {
+                                document.write(`<option value="${i}">${i}</option>`);
+                            }
+                        </script>
+                    </select>
+                </div>
+                <div class="select-row">
+                    <label for="under18">How many of the group are under 18?</label>
+                    <select id="under18" name="under18">
+                        <option value="" selected disabled>Choose...</option>
+                        <!-- Числа от 0 до 10 -->
+                        <script>
+                            for (let i = 0; i <= 10; i++) {
+                                document.write(`<option value="${i}">${i}</option>`);
+                            }
+                        </script>
+                    </select>
+                </div>
+                <div class="error-message" id="step4Error">Пожалуйста, укажите оба поля.</div>
+                <div class="buttons">
+                    <button type="button" class="btn btn-prev" id="prev4">Previous</button>
+                    <button type="button" class="btn btn-next" id="next4" disabled>NEXT STEP</button>
+                </div>
+            </div>
+
+            <!-- --------------- ШАГ 5: ЧТО ПРИВЛЕКАЕТ ---------------- -->
+            <div class="step" id="step5">
+                <h1 class="step-title">Which of these are most appealing?</h1>
+                <p class="step-subtitle">Please select up to three things</p>
+                <div class="appealing-list" id="appealingList">
+                    <!-- Список опций (будут заполнены JS) -->
+                </div>
+                <div class="error-message" id="step5Error">Пожалуйста, выберите от 1 до 3 опций.</div>
+                <div class="buttons">
+                    <button type="button" class="btn btn-prev" id="prev5">Previous</button>
+                    <button type="button" class="btn btn-next" id="next5" disabled>NEXT STEP</button>
+                </div>
+            </div>
+
+            <!-- --------------- ШАГ 6: БЮДЖЕТ ---------------- -->
+            <div class="step" id="step6">
+                <h1 class="step-title">What is your budget for this trip?</h1>
+                <p class="step-subtitle">Please select your desired budget from the options below (price per person)</p>
+                <div class="budget-container">
+                    <div class="budget-currency">
+                        <select id="currency" name="currency">
+                            <option value="USD" selected>USD</option>
+                            <option value="EUR">EUR</option>
+                            <option value="GBP">GBP</option>
+                            <!-- При необходимости можете расширить список валют -->
+                        </select>
+                    </div>
+                    <div class="budget-slider">
+                        <input type="range" id="budgetRange" name="budget" min="8000" max="50000" step="1000"
+                            value="20000" />
+                        <div class="budget-values" id="budgetValues">
+                            <span>8 000</span>
+                            <span>10 000</span>
+                            <span>12 500</span>
+                            <span>15 000</span>
+                            <span>20 000</span>
+                            <span>25 000</span>
+                            <span>35 000</span>
+                            <span>50 000</span>
+                        </div>
+                    </div>
+                    <p style="margin-top: 14px; font-size:1rem; color:#5a5a5a;">
+                        Selected: <strong id="budgetDisplay">20 000</strong> <span id="currencyDisplay">USD</span>
+                    </p>
+                </div>
+                <div class="error-message" id="step6Error">Пожалуйста, укажите бюджет.</div>
+                <div class="buttons">
+                    <button type="button" class="btn btn-prev" id="prev6">Previous</button>
+                    <button type="button" class="btn btn-next" id="next6">NEXT STEP</button>
+                </div>
+            </div>
+
+            <!-- --------------- ШАГ 7: КОНТАКТЫ ---------------- -->
+            <div class="step" id="step7">
+                <h1 class="step-title">Finally, how should we contact you?</h1>
+                <div class="contact-form">
+                    <input type="text" id="firstName" name="firstName" placeholder="First name" />
+                    <input type="text" id="lastName" name="lastName" placeholder="Last name" />
+                    <input type="tel" id="phone" name="phone" placeholder="+380 (your phone number)" />
+                    <input type="email" id="email" name="email" placeholder="Your email address" />
+                </div>
+                <div class="consents">
+                    <label>
+                        <input type="radio" name="consent" value="email" />
+                        I am happy to receive emails from Jacada Travel including the latest travel guides, tips and
+                        information.
+                    </label>
+                    <label>
+                        <input type="radio" name="consent" value="sms" />
+                        I am happy for Jacada to contact me by SMS to facilitate the planning of my trip. You may
+                        opt-out any time by replying STOP or ask for more information by replying HELP. Message
+                        frequency varies. Message and data rates may apply. Data handling information can be found on
+                        our <a href="#" style="color:#c0a06b; text-decoration:underline;">privacy policy</a>.
+                    </label>
+                    <label>
+                        <input type="radio" name="consent" value="phone_or_email" />
+                        I am happy for Jacada to contact me using the details provided via phone or email, in accordance
+                        with the <a href="#" style="color:#c0a06b; text-decoration:underline;">privacy policy</a>
+                        (required).
+                    </label>
+                </div>
+                <div class="error-message" id="step7Error">Пожалуйста, заполните все поля и выберите вариант связи.
+                </div>
+                <div class="buttons">
+                    <button type="button" class="btn btn-prev" id="prev7">Previous</button>
+                    <button type="submit" class="btn btn-next" id="submitBtn">SUBMIT</button>
+                </div>
+            </div>
+        </form>
+    </div>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

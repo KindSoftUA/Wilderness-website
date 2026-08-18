@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div id="progressContainer" style="max-width:800px; margin: 0 auto 30px;">
+  <div id="progressBar" style="
+    height: 6px; 
+    background: #eee; 
+    border-radius: 4px;
+    overflow: hidden;">
+    <div id="progressBarFill" style="
+      height: 100%; 
+      width: 0%; 
+      background: linear-gradient(90deg, #ffcc00, #cc9900);
+      transition: width 0.4s ease;"></div>
+  </div>
+</div>
+
+<div id="step1" class="quiz-step active">
+  <h1>Let's Get Planning!</h1>
+  <p>Congratulations - you're one step closer to designing your dream safari!<br />
+  Book with us and you'll experience the 'YZ difference' - we use genuine experts to create your trip, ensuring you'll have a life-changing safari.</p>
+  <h2>Do you know where you want to travel to?</h2>
+  <div class="btn-group" id="destinationBtns">
+    <button data-value="Yes, I know where I want to go.">Yes, I know where I want to go.</button>
+    <button data-value="I have an idea, but I'd like some advice.">I have an idea, but I'd like some advice.</button>
+    <button data-value="No idea - help me decide!">No idea - help me decide!</button>
+  </div>
+  <button id="next1" class="continue-btn" disabled>Continue &gt;</button>
+</div>
+
+
+<div id="step2" class="quiz-step">
+  <button class="back-btn" id="back2">&lt; Back a step</button>
+  <h2>What type of safari are you interested in?</h2>
+  <div class="destination-list" >
+    <div class="container"  >
+      <div class="country-row" id="safariTypeBtns">
+        <button class="country-btn" data-country="Tanzania"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49400/1-tanzania.jpg?quality=100&amp;v=1da5e0ea5d78910" alt="Tanzania Flag">Tanzania</button>
+        <button class="country-btn" data-country="Kenya"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49397/2-kenya.jpg?quality=100&amp;v=1da5e0e9b1d6940" alt="Kenya Flag">Kenya</button>
+        <button class="country-btn" data-country="South Africa"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49381/3-south-africa.jpg?quality=100&amp;v=1da5e0e9da8f620" alt="Kenya Flag">South Africa</button>
+        <button class="country-btn" data-country="Botswana"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49382/4-botswana.jpg?quality=100&amp;v=1da5e0eaaa6eb70" alt="Kenya Flag">Botswana</button>
+      </div>
+      <div class="country-row">
+        <button class="country-btn" data-country="Zimbabwe"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49384/5-zimbabwe.jpg?quality=100&amp;v=1da5e0ea26593d0" alt="Kenya Flag">Zimbabwe</button>
+        <button class="country-btn" data-country="Zambia"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49385/6-zambia.jpg?quality=100&amp;v=1da5e0ea9e410a0" alt="Kenya Flag">Zambia</button>
+        <button class="country-btn" data-country="Rwanda"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49386/7-rwanda.jpg?quality=100&amp;v=1da5e0e9bc4ccd0" alt="Rwanda Flag">Rwanda</button>
+        <button class="country-btn" data-country="Namibia"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49387/8-namibia.jpg?quality=100&amp;v=1da5e0ea7c6d5f0" alt="Namibia Flag">Namibia</button>
+      </div>
+      <div class="country-row">
+        <button class="country-btn" data-country="Uganda"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49388/9-uganda.jpg?quality=100&amp;v=1da5e0e9edfc870" alt="Kenya Flag">Uganda</button>
+        <button class="country-btn" data-country="Malawi"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49399/10-malawi.jpg?quality=100&amp;v=1da5e0e9f6d1450" alt="Kenya Flag">Malawi</button>
+        <button class="country-btn" data-country="Mozambique"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49395/11-mozambique.jpg?quality=100&amp;v=1da5e0eaacd1110" alt="Rwanda Flag">Mozambique</button>
+        <button class="country-btn" data-country="Mauritius"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49391/12-mauritius.jpg?quality=100&amp;v=1da5e0e9d07ad10" alt="Kenya Flag">Mauritius</button>
+      </div>
+      <div class="country-row">
+      
+        <button class="country-btn" data-country="Seychelles"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49398/13-seychelles.jpg?quality=100&amp;v=1da5e0ea6001fb0" alt="Kenya Flag">Seychelles</button>
+        <button class="country-btn" data-country=">Republic of Congo"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49392/14-congo.jpg?quality=100&amp;v=1da5e0ea9562880" alt="Rwanda Flag">Republic of Congo</button>
+        <button class="country-btn" data-country="Cape Town"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49393/15-cape-town.jpg?quality=100&amp;v=1da5e0ea732d350" alt="Namibia Flag">Cape Town</button>
+        <button class="country-btn" data-country="Victoria Falls"> <img src="https://yellowzebrasafaris.com/cdn-cgi/image/w=160%2Ch=160%2Cformat=webp%2Cquality=70%2Cfit=cover/media/49394/16-victoria-falls.jpg?quality=100&amp;v=1da5e0ea64e8dd0" alt="Kenya Flag">Victoria Falls</button>
+      </div>
+      <div style="margin:10px"></div>
+      <button id="next2" class="continue-btn" disabled>Continue &gt;</button>
+    </div>
+   
+  </div>
+  </div>
+  <!--p>Please select one safari type</p>
+  
+  <div class="btn-group" id="safariTypeBtns">
+    <button data-value="Pure Safari">Pure Safari</button>
+    <button data-value="Safari with extras">Safari with extras</button>
+    <button data-value="Bush & beach">Bush & beach</button>
+    <button data-value="Open to all ideas">Open to all ideas</button>
+  </div>
+  <button id="next2" class="continue-btn" disabled>Continue &gt;</button>
+</div-->
+
+<div id="step3" class="quiz-step">
+  <button class="back-btn" id="back3">&lt; Back a step</button>
+  <h2>When would you like to go?</h2>
+  <div>
+    <button id="ideaBtn" class="selected">I have an idea</button>
+    <button id="exactDatesBtn">I have exact dates</button>
+  </div>
+  <div class="year-nav">
+    <button id="prevYearBtn">&lt;</button>
+    <div id="currentYear">2025</div>
+    <button id="nextYearBtn">&gt;</button>
+  </div>
+  <div class="months" id="monthsContainer">
+    <!-- Months buttons inserted by JS -->
+  </div>
+  <button id="next3" class="continue-btn" disabled>Continue &gt;</button>
+</div>
+
+<div id="step4" class="quiz-step">
+  <button class="back-btn" id="back4">&lt; Back a step</button>
+  <h2>Who are you travelling with?</h2>
+  <p>We tailor-make safaris to perfectly suit your needs - whether that's travelling with friends and family, or going on a couple's adventure.</p>
+  <div class="btn-group" id="travellingWithBtns">
+    <button name="Family" data-value="Family">Family</button>
+    <button name="Couple" data-value="Couple">Couple</button>
+    <button name="Honeymoon" data-value="Honeymoon">Honeymoon</button>
+    <button name="friends" data-value="Group of friends">Group of friends</button>
+    <button name="solo" data-value="Solo">Solo</button>
+  </div>
+  <div id="travelersCount" style="margin-top:20px; display:none;">
+    <label for="numAdults">Number of Adults</label>
+    <select id="numAdults" name="numAdults">
+      <option value="1">1 Adult</option>
+      <option value="2">2 Adults</option>
+      <option value="3">3 Adults</option>
+      <option value="4">4 Adults</option>
+    </select>
+    <label for="numChildren" style="margin-left:20px;">Number of Children</label>
+    <select id="numChildren" name="numChildren">
+      <option value="0">0 Children</option>
+      <option value="1">1 Child</option>
+      <option value="2">2 Children</option>
+      <option value="3">3 Children</option>
+      <option value="4">4 Children</option>
+    </select>
+  </div>
+  <div id="childrenAgesContainer" style="margin-top:10px; display:flex; gap: 10px; flex-wrap: wrap;"></div>
+  <button id="next4" class="continue-btn" disabled>Continue &gt;</button>
+</div>
+
+<div id="step5" class="quiz-step">
+  <button class="back-btn" id="back5">&lt; Back a step</button>
+  <h2>Do you have a budget in mind?</h2>
+  <p>YZ prices <b>include</b> internal flights, accommodation, expert guiding, and private transfers.</p>
+  <div class="btn-group" id="budgetBtns">
+    <button name="budgetBtns" data-value="Up to £7 000">Up to £7 000</button>
+    <button name="budgetBtns" data-value="£7 000 - £15 000">£7 000 - £15 000</button>
+    <button name="budgetBtns" data-value="£15 000 - £30 000">£15 000 - £30 000</button>
+    <button name="budgetBtns" data-value="£30 000 +">£30 000 +</button>
+  </div>
+  <button id="next5" class="continue-btn" disabled>Continue &gt;</button>
+</div>
+
+<div id="step6" class="quiz-step">
+  <button class="back-btn" id="back6">&lt; Back a step</button>
+  <h2>Let us know who you are.</h2>
+  <p>These are the final details that we need. Then you will be matched with an expert, who will contact you to start planning your safari.</p>
+  <form id="finalForm" method="post" action="https://getform.io/f/aoloolvb" >
+    <div class="form-grid">
+      <div>
+        <label for="firstName">First Name*</label>
+        <input type="text" id="firstName" name="firstName" required />
+      </div>
+      <div>
+        <label for="lastName">Last Name*</label>
+        <input type="text" id="lastName" name="lastName" required />
+      </div>
+      <div>
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" name="phone" />
+      </div>
+      <div>
+        <label for="email">Email Address*</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div>
+        <label for="country">Country of Residence*</label>
+        <select id="country" name="country" required>
+          <option value="">Select country</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="United States">United States</option>
+          <option value="Canada">Canada</option>
+          <option value="Australia">Australia</option>
+          <!-- Add more countries as needed -->
+        </select>
+      </div>
+      <div>
+        <label for="hearAbout">How did you hear about us?*</label>
+        <select id="hearAbout" name="hearAbout" required>
+          <option value="">Select option</option>
+          <option value="Friend or Family">Friend or Family</option>
+          <option value="Online Search">Online Search</option>
+          <option value="Social Media">Social Media</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+      <div style="grid-column: 1 / -1;">
+        <label for="additionalInfo">Is there anything you would like to add?</label>
+        <textarea id="additionalInfo" name="additionalInfo" placeholder="We are looking to experience..."></textarea>
+      </div>
+      <div class="checkbox-group" style="grid-column: 1 / -1;">
+        <input type="checkbox" id="newsletter" name="newsletter" />
+        <label for="newsletter">Sign me up for the Yellow Zebra newsletter</label>
+      </div>
+    </div>
+    <button type="submit" id="submitBtn" class="continue-btn" disabled>Send &gt;</button>
+  </form>
+</div>
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>

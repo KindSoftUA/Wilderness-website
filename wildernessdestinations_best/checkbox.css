@@ -1,0 +1,91 @@
+/* Hide default checkbox */
+.custom-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Custom style container */
+.checkbox-label {
+  margin-top: 2.75vh;
+  margin-bottom: -0.4vh !important;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Visible custom checkbox */
+.custom-checkbox-style {
+  margin-right: 1vw;
+  background-color: hsla(0, 0%, 100%, 0.1) !important;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 0px !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+/* Check mark when checked */
+.custom-checkbox:checked+.custom-checkbox-style::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 3px;
+  width: 4px;
+  height: 11px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.custom-checkbox:checked+.custom-checkbox-style {
+  background-color: rgb(255, 110, 0) !important;
+}
+
+#input-organization {
+  margin-top: 3vh;
+  box-sizing: border-box;
+  font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+  letter-spacing: 2px;
+
+  width: 380px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* cleaned up */
+
+  background: rgba(0 0 0 / 0.5);
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: 2px solid transparent;
+  cursor: pointer;
+  text-transform: uppercase;
+  font-weight: 400;
+  user-select: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  min-width: 100px;
+
+  line-height: 1;
+  /* added */
+  vertical-align: middle;
+  /* added */
+  font-size: 15px;
+  text-align: left;
+}
+
+#input-organization input {
+  color: white !important;
+  font-size: 19px;
+}
+
+#input-organization p {
+  width: 100%;
+  position: relative;
+  left: -1.1vw;
+  top: 0.1vh;
+}

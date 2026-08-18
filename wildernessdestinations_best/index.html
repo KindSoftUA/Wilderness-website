@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dropdown1.css">
+  <link rel="stylesheet" href="calendar.css">
+  <link rel="stylesheet" href="calendar2.css">
+  <link rel="stylesheet" href="checkbox.css">
+  <link rel="stylesheet" href="counter.css">
+  <link rel="stylesheet" href="extended.css">
+  <link rel="stylesheet" href="art.css">
+  <link href="https://cdn.jsdelivr.net/npm/vanilla-tel-input@1.1.0/dist/vanilla-tel-input.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.css" />
+
+</head>
+
+<body>
+  <div class="quiz-container">
+    <div class="background-blur"></div>
+    <form id="travelQuiz" method="post" action="submit.php" novalidate>
+
+      <div class="step active" data-step="0">
+        <div class="page1">
+          <button type="button" class="back-btn" id="back0">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+          <h1>
+            Do you know where you <span class="mobile-break"><br /></span>would like to travel?
+          </h1>
+
+          <div id="next0" class="option-btn" data-value="YES">YES</div>
+          <div id="next100" class="option-btn" data-value="YES">ANYWHERE IN AFRICA</div>
+
+
+          <p id="start_info">
+            This will take 1 minute to complete
+          </p>
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+
+
+      </div>
+
+      <div class="step" data-step="1">
+        <div class="page2">
+          <button type="button" class="back-btn" id="back1">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+          <h1 id="title1">Where would you like to travel?</h1>
+          <div class="options-grid" id="step1-options">
+            <div class="option-btn" data-value="Botswana">
+              <p>Botswana</p>
+            </div>
+            <div class="option-btn" data-value="Namibia">
+              <p>Namibia</p>
+            </div>
+            <div class="option-btn" data-value="Rwanda">
+              <p>Rwanda</p>
+            </div>
+            <div class="option-btn" data-value="Tanzania">
+              <p>Tanzania</p>
+            </div>
+            <div class="option-btn" data-value="South Africa">
+              <p>South Africa</p>
+            </div>
+            <div class="option-btn" data-value="Zambia">
+              <p>Zambia</p>
+            </div>
+            <div class="option-btn" data-value="Zimbabwe">
+              <p>Zimbabwe</p>
+            </div>
+            <div class="option-btn" data-value="Kenya">
+              <p>Kenya</p>
+            </div>
+            <div class="option-btn" data-value="Kenya">
+              <p>Africa</p>
+            </div>
+            <div class="option-btn" data-value="Other" id="special_option_button">
+              <p>Other</p>
+            </div>
+          </div>
+          <input type="hidden" name="travel_destination" id="travel_destination" required />
+
+          <button id="next101" type="button" class="button_special1">
+            I HAVEN'T DECIDED YET
+          </button>
+
+          <button type="button" id="next1" class="button_next">
+            <span>NEXT</span>
+            <img src="./SVG Assets/arrow-right.png" />
+          </button>
+
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step" data-step="2">
+        <div class="page3">
+
+          <button type="button" class="corner-left-back" id="back3">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+          <h1>Do you have a specific region or camp in mind? <span class="hide_on_mobile">&nbsp;*&nbsp;</span><span
+              class="hide_on_desktop">(Optional)</span></h1>
+          <span id="special_on_desktop1" class="hide_on_mobile">&nbsp;*&nbsp;Optional</span>
+
+          <div class="custom-dropdown">
+            <button type="button" class="dropdown-toggle" aria-haspopup="listbox" aria-expanded="false">
+              <span class="selected-option">REGION OR CAMP</span>
+
+              <img src="./SVG Assets/arrow-down.png" class="dropdown-arrow" />
+            </button>
+            <ul class="dropdown-menu" role="listbox">
+              <li role="option" data-value="">
+                <h6>Sossusvlei</h6>
+                <p>Namibia</p>
+              </li>
+              <li role="option" data-value="">
+                <h6>Little Kulala</h6>
+                <p>Sossusvlei, Namibia</p>
+              </li>
+              <li role="option" data-value="Region 1">Region 1</li>
+              <li role="option" data-value="Region 2">Region 2</li>
+              <li role="option" data-value="Camp A">Camp A</li>
+              <li role="option" data-value="Camp B">Camp B</li>
+            </ul>
+
+            <input id="dropdown-input" class="invisible" type="text" />
+            <img id="dropdown-icon" class="invisible" src="./SVG Assets/arrow-up-dark.png" />
+            <!-- Hidden select element for form submission -->
+            <div class="hide_on_mobile hide_on_desktop">
+              <select name="region_camp" id="region_camp" class="hidden-select">
+                <option value="">REGION OR CAMP</option>
+                <option value="Region 1">Region 1</option>
+                <option value="Region 2">Region 2</option>
+                <option value="Camp A">Camp A</option>
+                <option value="Camp B">Camp B</option>
+              </select>
+            </div>
+          </div>
+
+          <button id="next102" type="button" class="button_special1">
+            I HAVEN'T DECIDED YET
+          </button>
+
+          <button type="button" id="next2" class="button_next">
+            <span>NEXT</span>
+            <img src="./SVG Assets/arrow-right.png" />
+          </button>
+
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step" data-step="3">
+        <div class="page4">
+
+          <button type="button" class="corner-left-back" id="back4">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+
+          <h1>When would you like to <span class="hide_on_desktop"><br></span>travel?</h1>
+          <div class="options" id="step3-options">
+            <div class="option-btn" data-index='1' data-value="I know exactly when">I know exactly when</div>
+            <div class="option-btn" data-index='2' data-value="I have a rough idea">I have a rough idea</div>
+            <div class="option-btn" data-index='3' data-value="Tell me when is best">Tell me when is best</div>
+          </div>
+          <input type="hidden" name="travel_time_option" id="travel_time_option" required />
+
+          <button type="button" id="next3" class="button_next">
+            <span>NEXT</span>
+            <img src="./SVG Assets/arrow-right.png" />
+          </button>
+
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step" data-step="4">
+        <div class="page5">
+
+
+
+          <button type="button" class="corner-left-back" id="back5">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+          <h1>When would you like to <span class="hide_on_desktop"><br></span>travel?</h1>
+
+
+          <div class="calendar">
+            <div class="month">
+              <div class="header">
+                <span id="arrow-to-left" class="arrow" onclick="prevMonth()">
+                  <img src="./SVG Assets/arrow-left.png" />
+                </span>
+                <span class="month-title" id="month1-title"></span>
+              </div>
+              <div class="weekdays">
+                <span>SUN</span><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span>
+              </div>
+              <div class="days" id="month1-days"></div>
+            </div>
+
+            <div class="month">
+              <div class="header">
+                <span class="month-title" id="month2-title"></span>
+                <span id="arrow-to-right" class="arrow" onclick="nextMonth()">
+                  <img src="./SVG Assets/arrow-right.png" />
+                </span>
+              </div>
+              <div class="weekdays">
+                <span>SUN</span><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span><span>SAT</span>
+              </div>
+              <div class="days" id="month2-days"></div>
+            </div>
+          </div>
+
+
+
+          <button type="button" id="next5" class="button_next">
+            <span>NEXT</span>
+            <img src="./SVG Assets/arrow-right.png" />
+          </button>
+
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step" data-step="5">
+        <div class="page6">
+
+
+
+          <button type="button" class="corner-left-back" id="back6">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+
+          <div id="page6_content" class="content">
+            <h1>Who are you travelling with?</h1>
+            <div class="options" id="step5-options">
+              <div class="option-btn" data-value="Couple">Couple</div>
+              <div class="option-btn" data-value="Solo">Solo</div>
+              <div class="option-btn" data-value="Family">Family</div>
+              <div class="option-btn" data-value="Friends">Friends</div>
+            </div>
+            <input type="hidden" name="travel_with" id="travel_with" required />
+            <div class="cont">
+              <label class="checkbox-label">
+                <input type="checkbox" name="trade_agent" value="1" class="custom-checkbox" />
+                <span class="custom-checkbox-style"></span>
+                I'm a trade agent enquiring for someone else
+              </label>
+              <label class="checkbox-label">
+                <input type="checkbox" name="media_opportunity" value="1" class="custom-checkbox" />
+                <span class="custom-checkbox-style"></span>
+                I am enquiring for a media opportunity
+              </label>
+            </div>
+            <div id="input-organization" class="floating-group">
+              <input type="text" id="org-input" class="floating-input" placeholder=" " />
+              <label for="org-input" class="floating-label">NAME OF ORGANISATION</label>
+            </div>
+
+          </div>
+
+          <button type="button" id="next6" class="button_next">
+            <span>NEXT</span>
+            <img src="./SVG Assets/arrow-right.png" />
+          </button>
+
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="step" data-step="6">
+
+        <h1>What is your travel budget per person?</h1>
+        <div class="options" id="step6-options">
+          <div class="option-btn" data-value="USD 7.5K - 10K">USD 7.5K - 10K</div>
+          <div class="option-btn" data-value="USD 10K - 20K">USD 10K - 20K</div>
+          <div class="option-btn" data-value="USD 20K - 40K">USD 20K - 40K</div>
+          <div class="option-btn" data-value="USD 40K+">USD 40K+</div>
+        </div>
+        <input type="hidden" name="travel_budget" id="travel_budget" required />
+        <button type="button" id="next6" disabled>Next</button>
+      </div>
+
+      <div class="step" data-step="7">
+        <div class="page8">
+
+
+
+          <!--HEADER LAYOUT-->
+          <button type="button" class="corner-left-back" id="back8">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+          <!--HEADER LAYOUT-->
+
+          <div class="container">
+            <h1>Tell us more about your trip*
+            </h1>
+            <span id="special_on_desktop1" class="hide_on_mobile">&nbsp;*&nbsp;Optional</span>
+
+
+            <textarea name="trip_details" rows="5"
+              placeholder="ARE YOU TRAVELING FOR A SPECIFIC PURPOSE, IS THERE ANYTHING SPECIFIC YOU WOULD LIKE TO EXPERIENCE ETC..."></textarea>
+
+            <h2>Have you been referred?
+            </h2>
+            <span id="special_on_desktop2">&nbsp;*&nbsp;Optional</span>
+
+            <div class="options" id="step7-options">
+              <div class="option-btn" data-value="Yes">Yes</div>
+              <div class="option-btn" data-value="No">No</div>
+            </div>
+
+
+            <div id="input-organization2" class="floating-group">
+              <input type="text" id="org-input" class="floating-input" placeholder=" " />
+              <label for="org-input" class="floating-label">NAME OF REFEREE</label>
+            </div>
+
+
+
+
+            <input type="hidden" name="referred" id="referred" />
+            <button type="button" id="skip7" class="skip-btn">
+              SKIP
+              <img src="./SVG Assets/arrow-right.png" />
+            </button>
+          </div>
+
+
+          <!--FOOTER-->
+          <div>
+            <button type="button" id="next8" class="button_next">
+              <span>NEXT</span>
+              <img src="./SVG Assets/arrow-right.png" />
+            </button>
+
+            <p class="start_info2">
+              PROGRESS
+            </p>
+
+            <div class="progress-wrapper">
+              <div class="progress-line"></div>
+            </div>
+          </div>
+          <!--FOOTER-->
+
+
+
+        </div>
+      </div>
+
+      <div class="step" data-step="8">
+        <div class="page9">
+
+
+
+          <!--HEADER LAYOUT-->
+          <button type="button" class="corner-left-back" id="back9">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+          <!--HEADER LAYOUT-->
+
+
+          <div class="container">
+
+            <h1>Your Details</h1>
+            <p>Our expert Travel Designers will contact you to design your bespoke journey.</p>
+
+
+            <!--ART-->
+            <div id="art1">
+              <link rel="stylesheet"
+                href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.17/css/intlTelInput.css" />
+              <div class="form-container">
+                <div class="input-group">
+                  <input type="email" id="email" required />
+                  <label for="email">EMAIL ADDRESS</label>
+                </div>
+
+                <div class="input-row">
+                  <div class="input-group">
+                    <input type="text" id="firstName" required />
+                    <label for="firstName">FIRST NAME</label>
+                  </div>
+                  <div class="input-group">
+                    <input type="text" id="surname" required />
+                    <label for="surname">SURNAME</label>
+                  </div>
+                </div>
+
+                <div class="input-group phone-special">
+                  <input id="phone" type="tel" required />
+                  <label for="phone">Phone number</label>
+                </div>
+
+              </div>
+            </div>
+            <!--ART-->
+
+            <div class="contact-method-container">
+              <span class="contact-method-label">Preferred method of contact</span>
+              <div class="row">
+                <label class="contact-option">
+                  <input type="radio" name="contact" value="email" checked />
+                  <span class="custom-radio"></span>
+                  Email
+                </label>
+                <label class="contact-option">
+                  <input type="radio" name="contact" value="phone" />
+                  <span class="custom-radio"></span>
+                  Phone
+                </label>
+                <label class="contact-option">
+                  <input type="radio" name="contact" value="video" />
+                  <span class="custom-radio"></span>
+                  Video
+                </label>
+              </div>
+            </div>
+
+            <label class="checkbox-label">
+              <input type="checkbox" name="trade_agent" value="1" class="custom-checkbox" />
+              <span class="custom-checkbox-style"></span>
+              <span class="text
+              
+              
+              
+              
+              
+              ">
+                I would like to receive the latest news from Wilderness
+              </span>
+            </label>
+
+
+            <input class="submit-button" type="submit" value="SUBMIT" />
+            <p class="policy">
+              All information provided will be processed by Wilderness in accordance with our
+              <span>privacy policy</span>.
+            </p>
+          </div>
+
+
+
+
+
+
+        </div>
+      </div>
+
+      <div class="step" data-step="9">
+        <div class="page10">
+
+          <!--HEADER LAYOUT-->
+          <button type="button" class="corner-left-back" id="back10">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+          <!--CONTAINER-->
+          <div class="container">
+            <h1>
+              When would you like to <span class="hide_on_desktop"><br /></span>travel?
+            </h1>
+            <p>
+              Choose as many as you like
+            </p>
+
+            <!--CALENDAR 2-->
+            <div class="calendar2">
+              <div class="header">
+                <span id="c2-arrow-left" class="arrow" onclick="prevMonth()">
+                  <img src="./SVG Assets/arrow-left.png" />
+                </span>
+                <span class="month-title" id="calendar2-month-title">2025</span>
+                <span id="c2-arrow-right" class="arrow" onclick="prevMonth()">
+                  <img src="./SVG Assets/arrow-right.png" />
+                </span>
+              </div>
+
+              <div id="c2-any-month" class="option-btn" data-value="YES">ANY MONTH</div>
+              <div class="c2-grid">
+
+              </div>
+            </div>
+            <!--CALENDAR 2-->
+          </div>
+
+        </div>
+        <!--CONTAINER-->
+
+        <!--FOOTER-->
+        <div>
+          <button type="button" id="next9" class="button_next">
+            <span>NEXT</span>
+            <img src="./SVG Assets/arrow-right.png" />
+          </button>
+
+          <p class="start_info2">
+            PROGRESS
+          </p>
+
+          <div class="progress-wrapper">
+            <div class="progress-line"></div>
+          </div>
+        </div>
+        <!--FOOTER-->
+      </div>
+
+      <div class="step" data-step="10">
+        <div class="page11">
+
+          <!--HEADER LAYOUT-->
+          <button type="button" class="corner-left-back" id="back11">
+            <img src="./SVG Assets/arrow-left-thick50.png" />
+            BACK
+          </button>
+          <button type="button" class="back-btn">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+              <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+              <g id="SVGRepo_iconCarrier">
+                <g id="Menu / Close_MD">
+                  <path id="Vector" d="M18 18L12 12M12 12L6 6M12 12L18 6M12 12L6 18" stroke="#ffffff" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round"></path>
+                </g>
+              </g>
+            </svg>
+          </button>
+
+          <template id="template-Couple">
+            <div class="page11_special">
+              <h1>What is your travel budget per person?</h1>
+              <div class="options">
+                <div class="option-btn">
+                  USD 7.5K - 10K
+                </div>
+                <div class="option-btn">
+                  USD 10K - 20K
+                </div>
+                <div class="option-btn">
+                  USD 20K - 40K
+                </div>
+                <div class="option-btn">
+                  USD 40K+
+                </div>
+              </div>
+            </div>
+          </template>
+          <template id="template-Solo">
+            <div class="page11_special">
+              <h1>What is your travel budget per person?</h1>
+              <div class="options">
+                <div class="option-btn">
+                  USD 7.5K - 10K
+                </div>
+                <div class="option-btn">
+                  USD 10K - 20K
+                </div>
+                <div class="option-btn">
+                  USD 20K - 40K
+                </div>
+                <div class="option-btn">
+                  USD 40K+
+                </div>
+              </div>
+            </div>
+          </template>
+          <template id="template-Family">
+            <h1>Who are you travelling with?</h1>
+            <div class="counter-container">
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Adults</strong>
+                  <span>Ages 17+</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">1</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Teenager</strong>
+                  <span>Ages 13-16</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">0</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Children</strong>
+                  <span>Ages 6-12</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">0</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+            </div>
+          </template>
+          <template id="template-Friends">
+            <h1>Who are you travelling with?</h1>
+            <div class="counter-container">
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Adults</strong>
+                  <span>Ages 17+</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">1</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+          </template>
+          <template id="template-Trade">
+            <h1>Who are you travelling with?</h1>
+            <div class="counter-container">
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Adults</strong>
+                  <span>Ages 17+</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">1</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Teenager</strong>
+                  <span>Ages 13-16</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">0</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Children</strong>
+                  <span>Ages 6-12</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">0</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+            </div>
+          </template>
+          <template id="template-Media">
+            <h1>Who are you travelling with?</h1>
+            <div class="counter-container">
+              <div class="counter-row">
+                <div class="counter-label">
+                  <strong>Adults</strong>
+                  <span>Ages 17+</span>
+                </div>
+                <div class="counter-buttons">
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M6 12L18 12" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                  <span class="value">1</span>
+                  <button type="button" class="counter-btn"><svg viewBox="0 0 24 24" fill="none"
+                      xmlns="http://www.w3.org/2000/svg">
+                      <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                      <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                      <g id="SVGRepo_iconCarrier">
+                        <path d="M4 12H20M12 4V20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"></path>
+                      </g>
+                    </svg></button>
+                </div>
+              </div>
+          </template>
+
+
+          <div id="page11_content" class="content">
+          </div>
+
+          <!--FOOTER-->
+          <div>
+            <button type="button" id="next11" class="button_next override-bg">
+              <span>NEXT</span>
+              <img src="./SVG Assets/arrow-right.png" />
+            </button>
+
+            <p class="start_info2">
+              PROGRESS
+            </p>
+
+            <div class="progress-wrapper">
+              <div class="progress-line"></div>
+            </div>
+          </div>
+          <!--FOOTER-->
+        </div>
+      </div>
+
+      <div class="progress-bar">
+        <div class="progress-bar-fill"></div>
+      </div>
+    </form>
+  </div>
+
+
+  <script src="main.js"></script>
+  <script src="dropdown1.js"></script>
+  <script src="calendar.js"></script>
+  <script src="calendar2.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.17/js/intlTelInput.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanilla-tel-input@1.1.0/dist/vanilla-tel-input.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+  <script>
+
+    const countryCodes = [
+      "us", "gb", "de", "ca", "au", "za", "fr", "it", "af", "al", "dz", "as", "ad", "ao", "ai", "ag", "ar", "am", "aw", "au", "at", "az", "bs", "bh", "bd", "bb", "by", "be", "bz", "bj", "bm", "bt", "bo", "ba", "bw", "br", "io", "vg", "bn", "bg", "bf", "bi", "kh", "cm", "ca", "cv", "bq", "ky", "cf", "td", "cl", "cn", "cx", "cc", "co", "km", "cd", "cg", "ck", "cr", "ci", "hr", "cu", "cw", "cy", "cz", "dk", "dj", "dm", "do", "ec", "eg", "sv", "gq", "er", "ee", "et", "fk", "fo", "fj", "fi", "fr", "gf", "pf", "ga", "gm", "ge", "de", "gh", "gi", "gr", "gl", "gd", "gp", "gu", "gt", "gg", "gn", "gw", "gy", "ht", "hn", "hk", "hu", "is", "in", "id", "ir", "iq", "ie", "im", "il", "it", "jm", "jp", "je", "jo", "kz", "ke", "ki", "xk", "kw", "kg", "la", "lv", "lb", "ls", "lr", "ly", "li", "lt", "lu", "mo", "mk", "mg", "mw", "my", "mv", "ml", "mt", "mh", "mq", "mr", "mu", "yt", "mx", "fm", "md", "mc", "mn", "me", "ms", "ma", "mz", "mm", "na", "nr", "np", "nl", "nc", "nz", "ni", "ne", "ng", "nu", "nf", "kp", "mp", "no", "om", "pk", "pw", "ps", "pa", "pg", "py", "pe", "ph", "pl", "pt", "pr", "qa", "re", "ro", "ru", "rw", "bl", "sh", "kn", "lc", "mf", "pm", "vc", "ws", "sm", "st", "sa", "sn", "rs", "sc", "sl", "sg", "sx", "sk", "si", "sb", "so", "za", "kr", "ss", "es", "lk", "sd", "sr", "sj", "sz", "se", "ch", "sy", "tw", "tj", "tz", "th", "tl", "tg", "tk", "to", "tt", "tn", "tr", "tm", "tc", "tv", "vi", "ug", "ua", "ae", "gb", "us", "uy", "uz", "vu", "va", "ve", "vn", "wf", "eh", "ye", "zm", "zw", "ax"
+    ];
+    let css = `
+      .iti__flag {
+        background-image: none !important;
+      }
+    `;
+
+    countryCodes.forEach(code => {
+      css += `
+      .iti__flag.iti__${code} {
+        background: url('./flags/${code}.svg') no-repeat center !important;
+        background-size: cover !important;
+        width: 20px !important;
+        height: 13px !important;
+        border-radius: 2px !important;
+        margin-top: 3px !important;
+      }
+    `;
+    });
+
+    const style = document.createElement("style");
+    style.type = "text/css";
+    style.appendChild(document.createTextNode(css));
+    document.head.appendChild(style);
+
+    const phoneInput = document.querySelector("#phone");
+
+    const iti = window.intlTelInput(phoneInput, {
+      initialCountry: "us",
+      nationalMode: false,
+      autoPlaceholder: "off",
+      utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.17/js/utils.js"
+    });
+
+    function updatePlaceholder() {
+      const countryData = iti.getSelectedCountryData();
+      phoneInput.placeholder = `+${countryData.dialCode}`;
+    }
+
+    updatePlaceholder();
+
+    phoneInput.addEventListener("countrychange", updatePlaceholder);
+  </script>
+
+</body>
+
+</html>

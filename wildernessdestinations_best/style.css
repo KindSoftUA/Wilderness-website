@@ -1,0 +1,1362 @@
+  @font-face {
+    font-family: "Athelas";
+    src: url("./Fonts/Athelas-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Atyp Display Medium";
+    src: url("./fonts/AtypDisplay-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
+
+
+  * {
+    box-sizing: border-box;
+    max-width: 100%;
+  }
+
+  body {
+    font-family: 'Georgia', serif;
+    background-size: cover;
+    color: white;
+    margin: 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .background-blur {
+    position: absolute;
+    left: 0;
+    top: 0;
+    inset: 0;
+    background: url('./background1.webp') no-repeat center center fixed;
+    filter: blur(10px);
+    background-size: cover;
+    background-position: center;
+    z-index: 0;
+  }
+
+
+
+  .quiz-container form {
+    width: 100vw;
+    height: 100vh;
+    position: relative;
+    z-index: 1;
+    color: white;
+    background: linear-gradient(to bottom,
+        rgba(255, 255, 255, 0.15) 0%,
+        /* light glow at top */
+        rgba(255, 255, 255, 0) 30%,
+        /* fade away */
+        rgba(0, 0, 0, 0) 60%,
+        /* mid stays untouched */
+        rgba(0, 0, 0, 0.35) 85%,
+        /* darker near bottom */
+        rgba(0, 0, 0, 0.6) 100%
+        /* fully dark at bottom */
+      );
+  }
+
+  h1 {
+    /*FONTS*/
+    font-family: "Athelas", Georgia, "Times New Roman", Baskerville, ui-serif, system-ui, -apple-system, serif;
+
+    margin: 0;
+    text-align: center;
+    font-weight: normal;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    margin-bottom: 25px;
+  }
+
+  .step {
+    display: none;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.35);
+  }
+
+  .step.active {
+    position: absolute !important;
+    top: 0;
+    left: 0;
+    display: block;
+    position: relative;
+  }
+
+  .options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .option-btn {
+    box-sizing: border-box;
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    letter-spacing: 2px;
+    /* cleaned up */
+
+    background: rgba(255 255 255 / 0.15);
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 600;
+    user-select: none;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    min-width: 100px;
+    text-align: center;
+
+    line-height: 1.2;
+    /* added */
+    vertical-align: middle;
+    /* added */
+  }
+
+  /* CUSTOM STYLE EFFECTS */
+  .hidden {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .visible {
+    visibility: visible;
+    opacity: 1;
+    pointer-events: auto;
+    transition: opacity 0.3s ease;
+  }
+
+
+  .option-btn.active {
+    background-color: white;
+    color: black !important;
+  }
+
+  #special_option_button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .page1 {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .page1 h1 {
+    width: 70vw;
+    margin-top: 0 !important;
+    margin-left: 0 !important;
+    font-size: 1.40rem;
+  }
+
+  .page1 .option-btn {
+    width: 92vw !important;
+  }
+
+
+  .page1 .progress-wrapper {
+    margin-left: 0 !important;
+  }
+
+  .page3 {
+    margin-top: -0.5vh !important;
+  }
+
+  .page3 .button_special1 {
+    margin-top: 0vh !important;
+  }
+
+  .option-btn.selected {
+    background: #d15300;
+    border-color: #ffa148;
+    color: white;
+  }
+
+  button,
+  input[type="submit"] {
+    background: #d15300;
+    border: none;
+    padding: 12px 25px;
+    font-weight: bold;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+  }
+
+  button[disabled],
+  input[disabled] {
+    background: #555;
+    cursor: not-allowed;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+    margin-bottom: 15px;
+    font-size: 1rem;
+    box-sizing: border-box;
+  }
+
+  label.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    user-select: none;
+    margin-bottom: 10px;
+  }
+
+  label.checkbox-label input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+  }
+
+  .back-btn {
+    background: none;
+    border: none;
+    color: white;
+    font-weight: 600;
+    margin-bottom: 20px;
+    cursor: pointer;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  }
+
+  .optional-text {
+    font-size: 0.8rem;
+    color: #ccc;
+    margin-top: -12px;
+    margin-bottom: 12px;
+  }
+
+  .progress-wrapper {
+    width: 100px;
+    height: 2.5px !important;
+    background: rgba(255 255 255 / 0.3) !important;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-top: 30px;
+    border: 1px solid rgba(255 255 255 / 0.3);
+    border: none !important;
+  }
+
+  #progressLine {
+    width: 0%;
+    display: block;
+    height: 100%;
+    background: #ff7525;
+    transition: width 0.3s ease;
+    border: none;
+  }
+
+  .skip-btn {
+    background: #444;
+    margin-bottom: 20px;
+  }
+
+  /*
+  ----------
+  Additional
+  ----------
+  */
+
+  button {
+    cursor: pointer;
+  }
+
+  .back-btn {
+    position: absolute;
+    right: 30px;
+    top: 24px;
+    max-width: 48px;
+    padding-left: 12px;
+    padding-right: 12px;
+    height: 48px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .back-btn svg {
+    width: 24px !important;
+    height: 24px;
+    display: block;
+    min-width: 24px;
+    min-height: 24px;
+  }
+
+  #start_info {
+    position: absolute;
+    bottom: 7.4vh;
+    width: 100vw;
+    font-family: "Atyp Display", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .start_info2 {
+    font-family: "Atyp Display", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif !important;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .progress-wrapper {
+    position: absolute;
+    bottom: 5vh;
+    margin-left: 60px;
+    width: calc(100% - 120px);
+    height: 4px;
+    background-color: transparent;
+    overflow: hidden;
+    border-bottom: 1.5px solid #ccc;
+  }
+
+  #title1 {
+    margin: 0;
+    margin-top: 10vh;
+    margin-bottom: 5vh;
+    margin-left: 5vw;
+  }
+
+  .progress-line {
+    width: 11%;
+    left: 0;
+    height: 4px;
+    background-color: rgb(255, 117, 37) !important;
+    transition: width 0.3s ease-in-out;
+  }
+
+  .w-0 {
+    width: 0% !important;
+  }
+
+  .w-25 {
+    width: 25% !important;
+  }
+
+  .w-50 {
+    width: 50% !important;
+  }
+
+  .w-75 {
+    width: 75% !important;
+  }
+
+  .w-100 {
+    width: 100% !important;
+  }
+
+  .options-grid {
+    width: 70vw !important;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0px;
+  }
+
+  .options-grid .option-btn {
+    max-width: 44vw;
+    padding-top: 20px;
+    margin-left: 5vw;
+    margin-right: -1vw;
+  }
+
+  .options-grid>.option-btn:nth-last-child(1):nth-child(odd) {
+    grid-column: 2;
+  }
+
+  .button_next {
+    position: absolute;
+    bottom: 8.5vh;
+    left: 0;
+    margin-left: 4vw;
+    width: 92vw;
+    padding-top: 20px;
+    padding-bottom: 16px;
+    height: 6.3vh;
+    border-radius: 8px;
+    background-color: rgb(18, 52, 56) !important;
+    color: rgba(255, 255, 255, 0.25) !important;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    opacity: 1;
+  }
+
+  .button_next img {
+    opacity: 0.5;
+  }
+
+  .override-bg {
+    background-color: #d15300 !important;
+    color: white !important;
+    opacity: 1;
+  }
+
+  .override-bg img {
+    opacity: 1 !important;
+  }
+
+
+  .button_next img {
+    position: relative;
+    left: 0.75vw;
+    width: 0.65rem;
+    height: 0.7rem;
+    opacity: inherit;
+  }
+
+  .button_special1 {
+    margin-left: 4vw;
+    margin-top: 0.75vh;
+    width: 92vw;
+    padding-top: 28px;
+    padding-bottom: 16px;
+    height: 6.3vh;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.25) !important;
+    border: 1.5px solid rgb(255, 110, 0);
+    color: white;
+    letter-spacing: 3px;
+    line-height: 0.5;
+    font-size: 0.85rem;
+    font-weight: 600;
+  }
+
+  .page3 h1 {
+    margin-top: 10vh !important;
+    margin-left: 2vw !important;
+    max-width: 96vw !important;
+    width: 96vw !important;
+    font-size: 1.4rem;
+  }
+
+  #region_camp {
+    margin-left: 4vw;
+    width: 92vw;
+    padding-top: 20px;
+    padding-bottom: 16px;
+    height: 6.3vh;
+    border-radius: 8px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: rgba(255, 255, 255, 0.5);
+    letter-spacing: 2px;
+    line-height: 0.5;
+    font-size: 0.75rem;
+  }
+
+  .page3 ul {
+    padding-top: 0px;
+  }
+
+  .page3 ul li {
+    width: 90%;
+    margin-left: 5%;
+    height: 64px !important;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 38px;
+    color: black;
+    font-style: normal !important;
+    letter-spacing: 0.5px;
+  }
+
+  .page3 ul li:first-of-type {
+    margin-top: 10px;
+  }
+
+  .page3 ul li h6 {
+    margin-top: 1vh !important;
+    margin-bottom: -1vh !important;
+    color: black;
+    font-size: 16px;
+    font-weight: 300 !important;
+  }
+
+  .page3 ul li p {
+    color: rgba(0, 0, 0, 0.5);
+    font-size: 12px;
+  }
+
+  /*RESPONSIVENESS*/
+  @media screen {
+    h1 {
+      margin-left: 5vw;
+      margin-top: 40vh;
+      max-width: 90vw;
+      font-size: 24px;
+    }
+
+    .back-btn {
+      right: 6vw;
+    }
+
+    .options-grid {
+      width: 96vw !important;
+      margin-left: 4vw;
+    }
+
+    .option-btn {
+      margin-left: 0vw !important;
+      margin-bottom: 1vh;
+      width: 44vw !important;
+      padding-top: 16px !important;
+      padding-bottom: 16px !important;
+      height: 6.3vh !important;
+      font-size: 14px;
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 0.5rem;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .option-btn p {
+      position: relative;
+      top: 0.25vh;
+    }
+
+    #title1 {
+      position: relative;
+      top: 1vh;
+      font-size: 1.4rem;
+    }
+
+    .progress-bar {
+      position: absolute;
+      bottom: 0vh !important;
+    }
+
+    .corner-left-back {
+      position: absolute;
+      left: -1vw;
+      top: 3.5vh;
+      background: transparent;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    .corner-left-back img {
+      position: relative;
+      left: 0vw;
+      margin-right: 1vw;
+      width: 0.7rem;
+      height: 0.7rem;
+      opacity: 1;
+    }
+
+    .start_info2 {
+      display: none;
+    }
+
+    .page10 .container {
+      position: relative;
+      top: -28.2vh;
+    }
+
+    .page10 p {
+      position: relative;
+      top: -0.5vh;
+      font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+      font-size: 12.5px;
+      letter-spacing: 0.1px;
+      text-align: center;
+    }
+
+    .calendar2 {
+      margin-top: 3.5vh;
+      margin-left: 16px;
+      width: 380px !important;
+    }
+
+    .calendar2 .arrow {
+      width: 13px;
+      height: 13px;
+    }
+
+    .calendar2 .month-title {
+      width: 100vw !important;
+      position: relative;
+      top: 0.25vh;
+    }
+
+    #c2-arrow-left {
+      position: relative;
+      left: calc(10vw - 16px);
+    }
+
+    #c2-arrow-right {
+      position: relative;
+      right: calc(10vw - 16px);
+    }
+
+    #c2-any-month {
+      position: relative;
+      top: 0.8vh;
+      width: 380px !important;
+      height: 54px !important;
+      margin-bottom: 1.75vh;
+      padding-top: 20px !important;
+      letter-spacing: 2.5px;
+    }
+  }
+
+  .page4 .options {
+    flex-direction: column;
+  }
+
+  .page4 .option-btn {
+    margin-left: 4vw !important;
+    width: 92vw !important;
+    height: 58px !important;
+    padding-top: 24px !important;
+  }
+
+  @media screen and (min-width:600px) {
+    h1 {
+      margin-bottom: 5vh;
+      width: 90vw !important;
+      font-size: 2.8rem !important;
+    }
+
+    .page1 {
+      position: relative;
+      top: -11.25vh;
+    }
+
+    .background-blur {
+      background-size: contain;
+    }
+
+    .option-btn,
+    .page1 .option-btn {
+      width: 327px !important;
+      height: 5.7vh !important;
+      font-size: 1rem;
+      padding-top: 16px !important;
+      margin-bottom: 0.8vh !important;
+    }
+
+    .background-blur {
+      position: absolute;
+      left: 0;
+      top: 0;
+      inset: 0;
+      background: url('./background1-desktop.webp') no-repeat center center fixed;
+      background-size: cover;
+      filter: blur(10px);
+      background-position: center;
+      z-index: 0;
+    }
+
+    .back-btn {
+      position: fixed;
+      top: 7vh !important;
+      right: 18.1vw !important;
+    }
+
+    #start_info {
+      font-size: 1.075rem;
+      bottom: 0.85vh;
+    }
+
+    .start_info2 {
+      display: block;
+      position: absolute;
+      bottom: -3.75vh;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      font-family: "Atyp Display Medium";
+    }
+
+    .progress-wrapper {
+      width: 400px;
+      height: 2px !important;
+      bottom: -3.85vh !important;
+    }
+
+    .progress-line {
+      height: 2px !important;
+      background-color: rgb(255, 117, 37) !important;
+      opacity: 1;
+    }
+
+    .page2 {
+      position: relative !important;
+      top: 6.5vh !important;
+    }
+
+    .page2 h1 {
+      margin-bottom: 8.5vh !important;
+    }
+
+    .options-grid {
+      width: 64vw !important;
+      grid-template-columns: repeat(3, 1fr);
+      margin-left: 18vw;
+      margin-right: 0vw;
+      column-gap: 12px;
+    }
+
+    .options-grid .option-btn {
+      padding-top: 12px !important;
+      width: 397px !important;
+      margin-left: 0vw !important;
+      margin-right: 0vw !important;
+    }
+
+    .button_next {
+      position: fixed;
+      width: 327px;
+      height: 54px !important;
+      left: 37.5vw;
+      bottom: 18.5vh !important;
+    }
+
+    .start_info2 {
+      position: fixed !important;
+      left: 39.5vw;
+      bottom: 7.25vh !important;
+      width: 400px;
+      text-align: center;
+    }
+
+    .progress-wrapper {
+      position: fixed !important;
+      left: 36.5vw;
+      bottom: 7.25vh !important;
+    }
+
+    .button_special1 {
+      margin-left: 18vw;
+      width: 64vw;
+      height: 54px;
+      padding-top: 20px;
+      padding-left: 0px;
+      padding-right: 0px;
+      font-size: 0.925rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+    }
+
+    .page3 .button_special1 {
+      margin-left: calc(50vw - 245px) !important;
+      width: 490px;
+    }
+
+    .option-btn.active {
+      background-color: white !important;
+      color: black !important;
+    }
+
+    .dropdown-arrow {
+      left: 0.6vw !important;
+      width: 11px !important;
+      height: 11px !important;
+    }
+
+    .page3 {
+      position: relative;
+      top: 6.5vh !important;
+    }
+
+    .page3 h1 {
+      margin-bottom: 8.25vh;
+    }
+
+    .page3 .button_special1 {
+      position: relative;
+      top: -0.5vh !important;
+    }
+
+    .corner-left-back {
+      position: fixed;
+      top: 7.8vh;
+      left: 15.8vw;
+      font-size: 15px;
+    }
+
+    .corner-left-back img {
+      position: relative;
+      left: 0.9vw;
+    }
+
+    #special_on_desktop1 {
+      position: absolute;
+      left: calc(50vw - 2vw);
+      top: 7vh;
+      font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    }
+
+    .page1 .progress-wrapper {
+      left: 39.5vw !important;
+    }
+
+    .page4 {
+      position: fixed !important;
+      top: -15.5vh;
+    }
+
+    .page4 h1 {
+      margin-bottom: 6vh;
+    }
+
+    .page4 .options {
+      margin-left: calc(50vw - 317px);
+      flex-direction: column;
+    }
+
+    .page4 .option-btn {
+      margin-left: 0vw !important;
+      margin-top: -1vh !important;
+      display: block !important;
+      width: 634px !important;
+      height: 54px !important;
+      padding-top: 17px !important;
+    }
+
+    .page5 {
+      position: fixed !important;
+      top: -23vh;
+    }
+
+    .page6 {
+      position: fixed !important;
+      top: -19vh;
+    }
+
+    .page6 .options {
+      position: absolute;
+      left: calc(50vw - 332px);
+      margin-top: -0.25vh;
+      width: 676px;
+      display: grid;
+      gap: 4px;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .page6 .option-btn {
+      width: 327px !important;
+    }
+
+    .page10 .container {
+      position: relative;
+      top: 16.75vh;
+      width: 100vw;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .page10 h1 {
+      margin: 0px;
+    }
+
+    .page10 p {
+      margin-top: 3.4vh;
+      font-size: 1rem;
+      letter-spacing: 0.5px;
+    }
+
+    .calendar2 {
+      width: 618px !important;
+      margin: 0px;
+    }
+
+    #c2-any-month {
+      width: 618px !important;
+      margin-top: -0.25vh;
+      margin-bottom: 2.5vh !important;
+      padding-top: 16px !important;
+    }
+
+    .c2-grid {
+      width: 618px !important;
+    }
+
+    .calendar2 .arrow {
+      display: inline-block;
+      min-width: 12px !important;
+      height: 12px !important;
+    }
+
+    .calendar2 img {
+      width: 12px !important;
+      height: 12px !important;
+    }
+
+    #c2-arrow-left {
+      top: -0.75vh;
+      left: 1.25vw;
+    }
+
+    #c2-arrow-right {
+      top: -0.75vh;
+      right: 1.25vw;
+    }
+
+    .calendar2 .header {
+      margin-top: 1.25vh;
+    }
+
+    .button_next {
+      bottom: 18.75vh !important;
+      font-size: 15px !important;
+      letter-spacing: 1.75px !important;
+    }
+
+    .button_next img,
+    .skip-btn img {
+      position: relative;
+      left: 0.25vw;
+      top: -0.1vh;
+      width: 9px;
+      height: 8px !important;
+    }
+  }
+
+  .mobile-break {
+    display: none;
+  }
+
+  @media (max-width: 600px) {
+    .mobile-break {
+      display: inline;
+    }
+
+    .hide_on_mobile {
+      display: none;
+    }
+
+    .page4 h1 {
+      margin-bottom: 4.25vh !important;
+      position: relative !important;
+      top: -28.5vh;
+      font-size: 22.5px !important;
+    }
+
+    .page4 .options {
+      position: relative !important;
+      top: -28.5vh;
+    }
+
+    .page4 .option-btn {
+      margin-top: -1.25vh !important;
+      letter-spacing: 3px;
+    }
+
+    .button_next {
+      padding-top: 20px !important;
+      padding-bottom: 20px !important;
+      height: 54px !important;
+      bottom: 8vh !important;
+    }
+
+    .page5 {
+      margin-top: -28.5vh;
+    }
+
+    .page5 h1 {
+      font-size: 22px;
+    }
+
+    .page6 .content {
+      position: relative;
+      left: 16px;
+      top: 10.9vh;
+      width: 380px;
+      height: 448px;
+    }
+
+    .page6 h1 {
+      max-width: 100% !important;
+      margin: 0px;
+      margin-bottom: 4.5vh;
+    }
+
+    .page6 .options {
+      display: grid;
+      grid-template-columns: repeat(1, 1fr);
+    }
+
+    .page6 .option-btn {
+      width: 100% !important;
+      padding-top: 20px !important;
+      font-size: 14.5px;
+      margin: 0px !important;
+      margin-bottom: 0.2vh !important;
+      letter-spacing: 2.5px;
+    }
+
+    .page1 {
+      position: relative;
+      top: 0.5vh;
+    }
+
+    .page1 h1 {
+      margin-bottom: 22px !important;
+    }
+
+    .page1 .option-btn {
+      padding-top: 22px !important;
+      letter-spacing: 2.75px !important;
+    }
+
+    .page1 .progress-wrapper {
+      bottom: 5.7vh !important;
+    }
+
+    .page2 #title1 {
+      margin-top: 10.85vh;
+    }
+
+    .page2 .options-grid {
+      position: relative;
+      top: 0.5vh;
+      gap: 0px;
+    }
+
+    .page2 .option-btn {
+      padding-top: 18px !important;
+      letter-spacing: 2.75px !important;
+      margin-bottom: 0.5rem !important;
+      height: 58px !important;
+    }
+
+    .page2 #next101 {
+      padding-top: 24px;
+      margin-top: 1.4vh;
+      letter-spacing: 2.5px !important;
+    }
+
+    .page2 .progress-wrapper,
+    .page3 .progress-wrapper,
+    .page4 .progress-wrapper,
+    .page5 .progress-wrapper {
+      bottom: 5.3vh;
+    }
+
+    .page2 .button_next,
+    .page3 .button_next,
+    .page5 .button_next {
+      bottom: 8.5vh !important;
+    }
+
+    .page3 .dropdown-toggle {
+      height: 56px !important;
+    }
+
+    .page3 #next102 {
+      padding-top: 24px !important;
+      margin-top: -0.2vh !important;
+      letter-spacing: 2.5px !important;
+    }
+
+    .page4 h1 {
+      top: -28.2vh !important;
+      font-size: 24px !important;
+    }
+
+    .page4 .options {
+      height: 190px !important;
+    }
+
+    .page4 .option-btn {
+      margin-bottom: 0.6rem !important;
+    }
+
+    .page5 .weekdays span {
+      font-size: 14px !important;
+    }
+
+    .page5 .month {
+      padding: 5px;
+      margin-top: 1vh;
+      margin-bottom: 11.6vh !important;
+    }
+
+    .page5 .month-title {
+      top: -0.65vh !important;
+    }
+
+    .page5 .weekdays {
+      top: 4.1vh;
+    }
+
+    .page5 .weekdays span {
+      font-size: 12.5px !important;
+      letter-spacing: 1.5px !important;
+    }
+
+    .page5 .days {
+      top: 5vh;
+    }
+
+    .page9 .contact-method-container {
+      top: -1.1vh !important;
+    }
+
+    .page9 .checkbox-label {
+      font-size: 15px !important;
+    }
+
+    #page11_content {
+      position: relative;
+      display: block !important;
+      flex-direction: column;
+      margin-top: 36.1vh !important;
+      height: 84.25vh !important;
+    }
+
+    #page11_content h1 {
+      position: relative;
+      left: 21px;
+    }
+
+    #page11_content .counter-container {
+      position: relative;
+      left: 16px;
+    }
+
+    .page11_special {
+      width: 100% !important;
+    }
+
+    .page11_special h1 {
+      position: relative;
+      left: 63px !important;
+    }
+
+    .page11_special .option-btn {
+      position: relative;
+      left: 16px;
+    }
+
+    .counter-row {
+      height: 47px !important;
+    }
+
+    .counter-buttons {
+      margin-top: 3px;
+    }
+
+    .counter-buttons .value {
+      margin-top: 1px;
+    }
+  }
+
+  @media (min-width: 600px) {
+    .hide_on_desktop {
+      display: none;
+    }
+  }
+
+  .page4_active {
+    border: 1px solid rgb(255, 110, 0) !important;
+  }
+
+
+  @media (min-width: 600px) {
+    h1 {
+      font-size: 48px !important;
+    }
+
+    .option-btn {
+      font-size: 15px !important;
+    }
+  }
+
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 24px !important;
+    }
+
+  }
+
+  /* Initially hidden */
+  #input-organization {
+    display: none;
+    position: relative;
+    margin-top: 1rem;
+    width: 300px;
+  }
+
+  /* Input field */
+  .floating-input {
+    width: 100%;
+    padding: 14px 10px 6px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    background-color: white;
+  }
+
+  /* Label on top of input */
+  .floating-label {
+    position: absolute;
+    top: 30px;
+    left: 10px;
+    color: #888;
+    background: white;
+    padding: 0 4px;
+    pointer-events: none;
+    transition: 0.2s ease all;
+    font-size: 15px !important;
+    letter-spacing: 2px !important;
+  }
+
+  /* When input is focused OR has content, move label up */
+  .floating-input:focus+.floating-label,
+  .floating-input:not(:placeholder-shown)+.floating-label {
+    top: 18px;
+    left: 8px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 12.5px !important;
+  }
+
+  #input-organization input {
+    background-color: transparent;
+  }
+
+  #input-organization label {
+    background-color: transparent;
+  }
+
+  /* Custom caret */
+  .floating-input {
+    caret-color: white;
+    /* Makes the cursor white */
+    font-size: 35px;
+    /* Slightly larger text, which also affects caret height */
+    padding-left: 6px;
+    /* Push text (and caret) closer to the left */
+    position: relative;
+    left: -16px;
+    top: 20px;
+  }
+
+  /* Optional: If you want a custom font or bolder look */
+  .floating-input {
+    font-family: inherit;
+    font-weight: 500;
+  }
+
+  .page6 input[type="checkbox"] {
+    appearance: none;
+    -webkit-appearance: none;
+    /* Safari */
+    -moz-appearance: none;
+    /* Firefox */
+    background-color: hsla(0, 0%, 100%, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 0px !important;
+    width: 24px !important;
+    height: 24px !important;
+  }
+
+  .page6 label {
+    margin-left: 0vw;
+    margin-bottom: 2vh;
+    color: rgba(255, 255, 255, 0.75);
+    font-family: "Atyp Display Medium", ui-sans-serif, system-ui, -apple-system, "Segoe UI";
+    font-size: 16.3px;
+    letter-spacing: 0.25px;
+  }
+
+  .page6 label span {
+    position: relative;
+  }
+
+  .page6 input[type="checkbox"]:checked {
+    background-color: #4caf50;
+  }
+
+  @media (min-width: 600px) {
+    .page6 .cont {
+      width: 40vw;
+      position: relative;
+      left: 29.6vw;
+      top: 15.5vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .page6 .cont span {
+      position: relative;
+      left: 0.6vw !important;
+    }
+
+    #input-organization {
+      width: 666px !important;
+      position: relative;
+      left: 32.75vw;
+      top: 15.5vh;
+      border-radius: 0.5rem !important;
+    }
+
+    #input-organization label {
+      padding-top: 5px;
+    }
+
+    .moved_up {
+      position: relative;
+      top: -5.8vh !important;
+    }
+
+    .page5 h1 {
+      margin-top: 39.75vh;
+    }
+
+    .calendar {
+      top: -2.5vh !important;
+    }
+
+    #arrow-to-left {
+      position: relative !important;
+      left: -0.2vw !important;
+    }
+
+    #arrow-to-right {
+      position: relative !important;
+      right: -0.2vw !important;
+    }
+
+    .weekdays {
+      margin-top: 3vh !important;
+    }
+
+    .days {
+      letter-spacing: 1px;
+    }
+
+  }

@@ -7,9 +7,8 @@ A lightweight, production-ready HTML5/CSS starter boilerplate optimized for spee
 - Pre-configured asset loading optimization (preloads, system fonts, and clean meta tags).
 ## Maintained by KindSoftUA
 Developed and maintained by **[KindSoftUA](https://kindsoftua.com/)** — an engineering team specializing in:
-- White-Label Web Development for Digital Agencies https://kindsoftua.com/wordpress-white-label.html
-- Figma-to-WordPress & Pixel-Perfect HTML Development
-- Core Web Vitals & PageSpeed Performance Optimization
-Visit our official website: [kindsoftua.com](https://kindsoftua.com/)
+- [Figma to WordPress & Pixel-Perfect HTML Development](https://kindsoftua.com/figma-to-wordpress-conversion.html)
+- [White-Label Web Development for Digital Agencies](https://kindsoftua.com/wordpress-white-label.html)
+- [Core Web Vitals & PageSpeed Performance Optimization](https://kindsoftua.com/wordpress-page-speed-optimization.html)
 ## License
 MIT License. Free to use for personal and commercial projects.
